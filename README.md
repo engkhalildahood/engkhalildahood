@@ -11,13 +11,15 @@ Every click in an app starts something the user never sees. That's the part I bu
 ![EF Core](https://img.shields.io/badge/EF_Core-6D4D60?style=for-the-badge)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-A3663F?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-1D1722?style=for-the-badge&logo=git&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-3A2C3B?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2F2433?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[MyTasks API](https://github.com/engkhalildahood/MyTask)** | REST API for managing tasks: full CRUD, filtering, search and input validation, split into four layers | ASP.NET Core, EF Core, SQL Server |
-| **[ECommerce Dashboard](https://github.com/engkhalildahood/ECommerce-API)** | API that calculates store statistics, with an admin page that shows them as cards and a chart | ASP.NET Core, MVC, EF Core, Chart.js |
+| **[MyTasks API](https://github.com/engkhalildahood/MyTask)** | REST API for managing tasks: full CRUD, filtering, search and input validation in four layers, with unit tests on every push | ASP.NET Core, EF Core, SQL Server, xUnit |
+| **[ECommerce Dashboard](https://github.com/engkhalildahood/ECommerce-API)** | API that calculates store statistics for an admin page, tested on every push against a real SQL Server | ASP.NET Core, MVC, EF Core, xUnit |
 
 ## How I work
 
